@@ -111,7 +111,7 @@ public class TypeDefinition : ITypeDefinition
         // For some reason, just checking type equality fails, but names work great
         Type? nullType = type.GetNullableUnderlyingType();
         if(nullType != null)
-            typeName = $"{GetTypeName(nullType, verbose, level + 1)}?";
+            typeName = $"{GetTypeName(nullType, verbose, level + 1)}";
         else if(typeof(int).Name == type.Name || typeof(short).Name == type.Name 
         || typeof(long).Name == type.Name ||  typeof(decimal).Name == type.Name 
         || typeof(double).Name == type.Name || typeof(decimal).Name == type.Name)

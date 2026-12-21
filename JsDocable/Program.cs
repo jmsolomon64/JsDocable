@@ -13,9 +13,7 @@ internal class Program
             return;
         }
 
-        IProjectContext ctx = input.Verbose ?
-            new VerboseProjectContext(input) :
-            new ProjectContext(input);
+        IProjectContext ctx = new ProjectContext(input);
         
         ctx.LoadMetaData();
         ctx.CreateDefinitions();

@@ -8,6 +8,7 @@
     <PackAsTool>true</PackAsTool>
   <ToolCommandName>jsdocable</ToolCommandName>
   <PackageOutputPath>./nupkg</PackageOutputPath>
+  <PackageVersion>1.2.6</PackageVersion>
   </PropertyGroup>
 
   <ItemGroup>

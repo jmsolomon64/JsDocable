@@ -10,7 +10,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <AllowMissingPrunePackageData>true</AllowMissingPrunePackageData>
   </PropertyGroup>
-  <Target Name="AfterBuild" BeforeTargets="Build">
-    <Exec Command="echo test" />
+  <Target Name="RunToolAfterBuild" AfterTargets="Build">
+    <Exec Command="dotnet jsdocable $(TargetPath) $(MSBuildProjectDirectory)/wwwroot/js Definitions" ConsoleToMSBuild="true" />
   </Target>
 </Project>

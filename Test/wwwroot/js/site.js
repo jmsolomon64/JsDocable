@@ -4,7 +4,8 @@
 // Write your JavaScript code.
 /**
  * 
- * @param {Test} pls 
+ * @param {NewTest} pls 
  */
 function test(pls) {
+    
 }

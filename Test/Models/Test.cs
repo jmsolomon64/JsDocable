@@ -16,4 +16,17 @@ public class Test
     public List<ErrorViewModel?> OptionalErrors {get; set;}
     public Dictionary<string, ErrorViewModel> OrderedErrors {get; set;}
     public Dictionary<string, ErrorViewModel?> OptionalOrderedErrors {get; set;}
+    public string? LetsAGooooo {get; set;}
+
+    public void Example()
+    {
+        
+    }
  }
+
+[JsDocable]
+ public class NewTest
+{
+    public int Id {get; set;}
+    public string Name {get;set;}
+}
